@@ -159,5 +159,5 @@ string GetInterpolatedBody(PB@ pb, string _body)
         parts[i] = Regex::Replace(parts[i], ThumbnailPattern, map.TrackId != 0 ? URL::TrackmaniaExchangeThumbnail + map.TrackId : "");
     }
 
-    return string::Join(parts, "[");
+    return Text::Join(parts, "[");
 }
