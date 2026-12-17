@@ -47,6 +47,6 @@ class Map
         for (uint i = 0; i < parts.Length; i++)
             parts[i] = Regex::Replace(parts[i], pattern, "");
 
-        return string::Join(parts, "$");
+        return Text::Join(parts, "$");
     }
 }
